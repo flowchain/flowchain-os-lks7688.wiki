@@ -5,5 +5,5 @@
 * Setup WiFi
 
 ```
-$ iot-tool -m STA -e 8 -s <YOUR-SSID> -p <SSID-PASSWORD>
+# iot-tool -m STA -e 8 -s <YOUR-SSID> -p <SSID-PASSWORD>
 ```
